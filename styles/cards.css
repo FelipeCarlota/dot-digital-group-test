@@ -1,0 +1,96 @@
+.cards-content-item {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2rem;
+  min-width: 0;
+  width: 100%;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  flex: 1 1 1rem;
+  min-height: 20rem;
+  min-width: 0;
+  box-sizing: border-box;
+  width: 15rem;
+  background-color: var(--primary-white-color);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-gray-color);
+  box-shadow: 0px 1px 2px 0px #0000000D;
+  transform: scale(1);
+  transform-origin: center center;
+  transition:
+    transform 0.4s ease-out,
+    box-shadow 0.4s ease,
+    background-color 0.35s ease,
+    color 0.35s ease;
+}
+
+.card-opened {
+  z-index: 2;
+  transform: scale(1.06);
+  background-color: var(--slate-color);
+  color: var(--primary-white-color);
+  border: 1px solid var(--border-gray-color);
+  box-shadow: 0px 4px 6px -4px #0000001A;
+  box-shadow: 0px 10px 15px -3px #0000001A;
+}
+
+.card-opened .text-content {
+  color: var(--primary-white-color);
+}
+
+.card-opened .btn-opened {
+  background-color: transparent;
+  color: var(--primary-white-color);
+  border: 1px solid var(--border-secondary-gray-color);
+}
+
+.card .text-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+/* Evita que as regras globais de `p` em index.css anulem o bloco acima */
+.card .text-content p {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: 1.75rem;
+  margin: 0;
+}
+
+.card:not(.card-opened) .text-content p {
+  color: var(--primary-title-color);
+}
+
+.card-opened .text-content p {
+  color: var(--primary-white-color);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.75rem;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.card button {
+  background-color: transparent;
+  width: fit-content;
+  align-self: center;
+}
+
+.card .btn-closed {
+  color: var(--primary-title-color);
+  background-color: transparent;
+}

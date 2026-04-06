@@ -1,0 +1,56 @@
+/* Player de áudio (Plyr) — estilização via variáveis CSS do Plyr */
+
+#questions .audio-player {
+  margin-top: 2.5rem;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.plyr__tooltip {
+  display: none;
+}
+
+#questions .audio-player .plyr {
+  --plyr-color-main: var(--primary-green-color);
+  --plyr-audio-controls-background: var(--primary-white-color);
+  --plyr-audio-control-color: var(--secondary-gray-color);
+  --plyr-range-thumb-background: var(--primary-white-color);
+  --plyr-range-fill-background: var(--primary-green-color);
+  --plyr-audio-range-track-background: rgba(0, 0, 0, 0.1);
+  --plyr-audio-progress-buffered-background: rgba(118, 185, 0, 0.28);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
+}
+
+#questions .audio-player .plyr__volume {
+  --plyr-range-thumb-background: var(--primary-white-color);
+  --plyr-range-fill-background: var(--slate-color);
+  --plyr-audio-range-track-background: rgba(0, 0, 0, 0.12);
+}
+
+#questions .audio-player .plyr__control:hover {
+  background: rgba(118, 185, 0, 0.15);
+}
+
+#questions .audio-player .plyr__control.plyr__tab-focus,
+#questions .audio-player .plyr__control:focus-visible {
+  outline: 2px solid var(--primary-green-color);
+  outline-offset: 2px;
+}
+
+#questions .audio-player .plyr__progress input[type=range]::-webkit-slider-thumb {
+  width: 6.69rem;
+  height: 0.75rem;
+  border-radius: 0.38rem;
+}
+#questions .audio-player .plyr__progress input[type=range]::-moz-range-thumb {
+  width: 6.69rem;
+  height: 0.75rem;
+  border-radius: 0.38rem;
+}
+#questions .audio-player .plyr__progress input[type=range]::-ms-thumb {
+  width: 6.69rem;
+  height: 0.75rem;
+  border-radius: 0.38rem;
+}

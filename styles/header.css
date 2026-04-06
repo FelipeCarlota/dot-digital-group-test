@@ -1,0 +1,113 @@
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background-image: url('../assets/img/header-background-img.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: rgba(34, 34, 34, 1);
+  min-height: 70vh;
+  color: #FFFFFF;
+}
+
+.header-container-text {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  gap: 2rem;
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+}
+
+.header-container-text h1 {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.header-container-text h1::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 55%;
+  min-height: 4.5rem;
+  display: block;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #76B900 0%, rgba(118, 185, 0, 0) 100%);
+}
+
+.header-container-text .btn {
+  background-color: var(--primary-green-color);
+}
+
+.header-container-text p {
+  padding: 2rem;
+  border-left: 1px solid var(--secondary-green-color);
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: 0 1 auto;
+  width: min(90vw, 100%);
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
+.header-content {
+  width: 32.26rem;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+header h1 {
+  font-size: 4.5rem;
+  letter-spacing: -0.11rem;
+  line-height: 4.5rem;
+  font-weight: 700;
+  color: var(--primary-white-color);
+}
+
+header p {
+  font-size: 1.13rem;
+  line-height: 1.83rem;
+  color: #cbd5e1;
+  overflow-wrap: anywhere;
+}
+
+header img {
+  width: 60%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+header span {
+  color: var(--primary-green-color);
+}
+
+header .btn {
+  font-weight: 700;
+  font-style: Bold;
+}
+
+.header-container-text .btn svg {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+}

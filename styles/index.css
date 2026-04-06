@@ -1,0 +1,197 @@
+@import 'header.css';
+@import 'footer.css';
+@import 'presentation.css';
+@import 'wave-breaking.css';
+@import 'slider.css';
+@import 'description.css';
+@import 'cards.css';
+@import 'audio.css';
+@import 'questionary.css';
+@import 'discursive-question.css';
+@import 'faq.css';
+@import 'responsive.css';
+@import 'accessibility.css';
+
+* {
+  font-family: Inter;
+  margin: 0;
+}
+
+body {
+  background-color: var(--secondary-bg-color);
+}
+
+:root {
+  /* Color */
+  --primary-bg-color: rgba(34, 34, 34, 1);
+  --secondary-bg-color: #F7F8F5;
+  --primary-title-color: #171D0C;
+  --secondary-title-color: #0F172A;
+  --primary-paragraph-color: #5C6B48;
+  --secondary-paragraph-color: #6B7280;
+  --third-paragraph-color: #64748B;
+  --primary-white-color: #FFFFFF;
+  --secondary-white-color: #F7F8F5;
+  --primary-gray-color: #64748B;
+  --secondary-gray-color: #6B7280;
+  --third-gray-color: #F3F4F6;
+  --fourth-gray-color: #E2E8F0;
+  --fifth-gray-color: #F5F5F5;
+  --sixth-gray-color: #525252;
+  --primary-blue-color: #334155;
+  --border-gray-color: #F3F4F6;
+  --slate-color: #0C0A08;
+  --border-secondary-gray-color: #E5E7EB;
+  --border-third-gray-color: rgba(229, 231, 235, 0.5);
+  --primary-green-color: #76B900;
+  --secondary-green-color: rgba(118, 185, 0, 0.1);
+  --third-green-color: #14532D;
+  --fourth-green-color: #166534;
+  --fifth-green-color: #DCFCE7;
+  --sixth-green-color: #77B902;
+  --primary-brown-color: #713F12;
+  --third-title-color: #0f172a;
+  --secondary-brown-color: rgba(113, 63, 18, 0.9);
+  --primary-yellow-color: #FFF9C4;
+  --slider-button-hover-color: #1C232F;
+  --slider-button-color: #1C232F;
+}
+
+section {
+  padding: 4rem 0 0;
+}
+
+main {
+  padding-bottom: 8rem;
+}
+
+h1 {
+  font-family: Inter;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 3rem;
+  line-height: 3rem;
+  letter-spacing: -0.07rem;
+  vertical-align: middle;
+  color: var(--primary-title-color);
+}
+
+h2 {
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  letter-spacing: 0rem;
+  text-align: center;
+  vertical-align: middle;
+  color: var(--secondary-title-color);
+}
+
+i {
+  height: fit-content !important;
+}
+
+h3 {
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  letter-spacing: 0rem;
+  vertical-align: middle;
+  color: var(--third-title-color);
+}
+
+p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.75rem;
+  letter-spacing: 0rem;
+  vertical-align: middle;
+  color: var(--primary-paragraph-color);
+}
+
+.container {
+  max-width: 80vw;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: rgba(118, 185, 0, 0.3);
+  border: none;
+  border-radius: 0.25rem;
+  padding: 1rem 2rem;
+}
+
+.btn-opened {
+  background-color: var(--primary-white-color);
+  color: var(--primary-green-color);
+  border: 1px solid var(--primary-green-color);
+}
+
+.btn-closed {
+  background-color: transparent;
+  color: var(--primary-white-color);
+  border: 1px solid var(--border-secondary-gray-color);
+}
+
+.icon-dot {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1.5rem !important;
+  height: 1.5rem !important;
+  font-style: normal;
+  vertical-align: -0.125em;
+  background: url("../assets/img/quest-icon.png") center / contain no-repeat;
+}
+
+.icon-write {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1.5rem !important;
+  height: 1.5rem !important;
+  font-style: normal;
+  vertical-align: -0.125em;
+  background: url("../assets/img/write-icon.png") center / contain no-repeat;
+}
+
+input[type='checkbox'],
+input[type='radio'] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  opacity: 1;
+  border-radius: 0.25rem;
+  border: 0.0625rem solid rgba(209, 213, 219, 1);
+  background-color: var(--primary-white-color);
+  vertical-align: middle;
+  cursor: pointer;
+  flex-shrink: 0;
+  transform: rotate(0deg);
+}
+
+input[type='radio'] {
+  border-radius: 50%;
+  background-color: var(--primary-white-color);
+}
+
+input[type='checkbox']:checked {
+  background-color: var(--primary-white-color);
+  border: 0.0625rem solid rgba(209, 213, 219, 1);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230C0A08' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+  background-size: 0.75rem;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+input[type='radio']:checked {
+  background-color: var(--primary-green-color);
+  border-color: var(--primary-green-color);
+  background-image: radial-gradient(circle, var(--primary-white-color) 35%, transparent 36%);
+}

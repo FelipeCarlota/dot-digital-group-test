@@ -1,0 +1,86 @@
+#slider .image-slider {
+  width: 100%;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.15);
+}
+
+#slider .slider-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  row-gap: 0.5rem;
+  padding: 1rem 1.25rem 1.25rem;
+  background: var(--primary-white-color);
+}
+
+#slider .slider-controls .swiper-pagination {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  margin: 0 !important;
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  width: auto !important;
+  max-width: none;
+}
+
+#slider .image-slider .swiper-slide {
+  aspect-ratio: 16 / 9;
+  background: var(--border-gray-color);
+}
+
+#slider .image-slider .swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#slider .slider-controls .swiper-button-prev,
+#slider .slider-controls .swiper-button-next {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  margin: 0 !important;
+  flex-shrink: 0;
+  color: var(--slider-button-color);
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  transform: none !important;
+  border: 1px solid var(--border-secondary-gray-color);
+}
+
+#slider .slider-controls .swiper-button-prev:hover,
+#slider .slider-controls .swiper-button-next:hover,
+#slider .slider-controls .swiper-button-prev:focus-visible,
+#slider .slider-controls .swiper-button-next:focus-visible {
+  background-color: var(--slider-button-hover-color, #1c232f) !important;
+  color: var(--primary-white-color);
+}
+
+#slider .slider-controls .swiper-button-prev::after,
+#slider .slider-controls .swiper-button-next::after {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+#slider .image-slider .swiper-pagination-bullet {
+  background-color: var(--border-secondary-gray-color);
+  background-image: none !important;
+  opacity: 1;
+}
+
+#slider .image-slider .swiper-pagination-bullet-active {
+  background-color: var(--slider-button-hover-color, #1c232f) !important;
+  background-image: none !important;
+  opacity: 1;
+}

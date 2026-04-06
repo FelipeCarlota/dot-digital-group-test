@@ -1,0 +1,41 @@
+#presentation #player {
+  width: 100%;
+  min-height: 33.75rem;
+}
+
+#presentation #player .plyr {
+  height: 100%;
+  min-height: 33.75rem;
+}
+
+#presentation #player .plyr__video-wrapper {
+  height: 100%;
+}
+
+.player-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.player-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.50rem;
+}
+
+/* Mesma aparência que os antigos h1 destas secções (evita estilos globais de h2: centro, tamanho menor) */
+#presentation #presentation-heading,
+#questions #questions-heading {
+  font-family: Inter, sans-serif;
+  font-weight: 900;
+  font-size: 3rem;
+  line-height: 3rem;
+  letter-spacing: -0.07rem;
+  text-align: left;
+  color: var(--primary-title-color);
+}
+
+#presentation p {
+  font-size: 1.13rem;
+}
