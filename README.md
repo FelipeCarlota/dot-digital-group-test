@@ -4,6 +4,8 @@ Página estática de apresentação com vídeo (YouTube), áudio, galeria, cart�
 
 ## Como rodar
 
+Baixe ou clone o repositório para algum diretório local.
+
 O projeto não usa Node nem build: é **HTML, CSS e JavaScript** servidos como ficheiros estáticos.
 
 ### Recomendado: servidor HTTP local
@@ -11,7 +13,7 @@ O projeto não usa Node nem build: é **HTML, CSS e JavaScript** servidos como f
 Abrir `index.html` diretamente no navegador (`file://`) pode limitar o comportamento de iframes (vídeo), pedidos a CDNs ou políticas de conteúdo misto. Use um servidor local na pasta do projeto:
 
 ```bash
-cd "/caminho/para/DOT Digital Group"
+cd "/caminho/para/dot-digital-group-test"
 python3 -m http.server 8080
 ```
 
