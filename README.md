@@ -57,9 +57,14 @@ DOT Digital Group/
     ├── accessibility.css      # .sr-only, skip-link, foco visível
     ├── header.css, footer.css
     ├── presentation.css       # Bloco do vídeo
-    ├── wave-breaking.css, description.css, cards.css
-    ├── slider.css, audio.css
-    ├── questionary.css, discursive-question.css, faq.css
+    ├── wave-breaking.css,  
+    ├── description.css,
+    ├── cards.css,
+    ├── slider.css,
+    ├── audio.css,
+    ├── questionary.css,
+    ├── discursive-question.css,
+    ├── faq.css,
     └── responsive.css         # Media queries
 ```
 
